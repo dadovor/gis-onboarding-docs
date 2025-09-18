@@ -1,0 +1,33 @@
+# Sphinx build outputs
+/build/
+/**/_build/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Sphinx sources generated automatically (optional)
+*.rst.txt
+
+# Python virtual environments
+venv/
+env/
+
+# Editor temp files
+*.swp
+*.swo
+*.swn
+*.bak
+*.tmp
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Other common temp files
+*.orig
+*.rej
